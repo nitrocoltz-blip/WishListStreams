@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796091552917,
+  "updatedAt": 1796179565216,
   "items": [
     {
       "appid": 1984020,
@@ -58,7 +58,7 @@
     {
       "appid": 1540210,
       "name": "Arizona Sunshine® VR 2",
-      "price": "7,79€",
+      "price": "29,99€",
       "priority": 7,
       "date_added": 1764963981,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1540210/header.jpg?t=1780946081",
@@ -85,7 +85,7 @@
     {
       "appid": 1145360,
       "name": "Hades",
-      "price": "6,12€",
+      "price": "24,50€",
       "priority": 10,
       "date_added": 1761594018,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg?t=1758127023",
@@ -139,7 +139,7 @@
     {
       "appid": 1259420,
       "name": "Days Gone",
-      "price": "13,19€",
+      "price": "39,99€",
       "priority": 16,
       "date_added": 1791661838,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/header.jpg?t=1750947718",
