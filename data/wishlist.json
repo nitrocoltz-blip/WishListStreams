@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796816007232,
+  "updatedAt": 1796872323264,
   "items": [
     {
       "appid": 1984020,
@@ -58,7 +58,7 @@
     {
       "appid": 1540210,
       "name": "Arizona Sunshine® VR 2",
-      "price": "9,99€",
+      "price": "29,99€",
       "priority": 7,
       "date_added": 1764963981,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1540210/header.jpg?t=1780946081",
@@ -76,7 +76,7 @@
     {
       "appid": 546560,
       "name": "Half-Life: Alyx",
-      "price": "14,50€",
+      "price": "57,99€",
       "priority": 9,
       "date_added": 1764679826,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg?t=1790202165",
@@ -94,7 +94,7 @@
     {
       "appid": 617830,
       "name": "SUPERHOT VR",
-      "price": "8,99€",
+      "price": "22,49€",
       "priority": 11,
       "date_added": 1764680270,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/header.jpg?t=1789468028",
@@ -124,7 +124,7 @@
       "price": "59,99€",
       "priority": 14,
       "date_added": 1791490559,
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/3b3bcdecd51d41df8efbddb97fa87034238ba99f/header.jpg?t=1796808913",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/3b3bcdecd51d41df8efbddb97fa87034238ba99f/header.jpg?t=1796829096",
       "type": "game"
     },
     {
