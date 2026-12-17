@@ -1,10 +1,10 @@
 {
-  "updatedAt": 1797513361746,
+  "updatedAt": 1797545387368,
   "items": [
     {
       "appid": 1984020,
       "name": "Everhood 2",
-      "price": "19,50€",
+      "price": "9,75€",
       "priority": 1,
       "date_added": 1791044384,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984020/header.jpg?t=1790104182",
@@ -13,7 +13,7 @@
     {
       "appid": 1229490,
       "name": "ULTRAKILL",
-      "price": "21,49€",
+      "price": "16,11€",
       "priority": 2,
       "date_added": 1765999472,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229490/header.jpg?t=1797378517",
@@ -31,7 +31,7 @@
     {
       "appid": 2584270,
       "name": "Mortal Shell II",
-      "price": "49,99€",
+      "price": "34,99€",
       "priority": 4,
       "date_added": 1788135133,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2584270/0a4c23b70ced29fac344186ea564dae67c80cfd6/header.jpg?t=1795971855",
@@ -40,7 +40,7 @@
     {
       "appid": 629730,
       "name": "Blade and Sorcery",
-      "price": "29,99€",
+      "price": "23,99€",
       "priority": 5,
       "date_added": 1766004569,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/629730/1ca46516d0d085ac43a2ca0dcb10d0073007fb03/header.jpg?t=1796385007",
@@ -49,7 +49,7 @@
     {
       "appid": 1326470,
       "name": "Sons Of The Forest",
-      "price": "28,99€",
+      "price": "7,82€",
       "priority": 6,
       "date_added": 1751627043,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
@@ -58,7 +58,7 @@
     {
       "appid": 1540210,
       "name": "Arizona Sunshine® VR 2",
-      "price": "29,99€",
+      "price": "7,49€",
       "priority": 7,
       "date_added": 1764963981,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1540210/header.jpg?t=1780946081",
@@ -67,7 +67,7 @@
     {
       "appid": 377160,
       "name": "Fallout 4",
-      "price": "19,99€",
+      "price": "4,99€",
       "priority": 8,
       "date_added": 1791125357,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377160/header.jpg?t=1786648137",
@@ -76,7 +76,7 @@
     {
       "appid": 546560,
       "name": "Half-Life: Alyx",
-      "price": "57,99€",
+      "price": "14,49€",
       "priority": 9,
       "date_added": 1764679826,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg?t=1790202165",
@@ -85,7 +85,7 @@
     {
       "appid": 1145360,
       "name": "Hades",
-      "price": "24,50€",
+      "price": "6,12€",
       "priority": 10,
       "date_added": 1761594018,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg?t=1758127023",
@@ -94,7 +94,7 @@
     {
       "appid": 617830,
       "name": "SUPERHOT VR",
-      "price": "22,49€",
+      "price": "8,99€",
       "priority": 11,
       "date_added": 1764680270,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617830/header.jpg?t=1789468028",
@@ -112,7 +112,7 @@
     {
       "appid": 1313140,
       "name": "Cult of the Lamb",
-      "price": "22,99€",
+      "price": "9,19€",
       "priority": 13,
       "date_added": 1791044544,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/19f32bb477a6e9d058e05193b4e282149bd70644/header.jpg?t=1786554901",
@@ -121,7 +121,7 @@
     {
       "appid": 1771300,
       "name": "Kingdom Come: Deliverance II",
-      "price": "59,99€",
+      "price": "17,99€",
       "priority": 14,
       "date_added": 1791490559,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/3b3bcdecd51d41df8efbddb97fa87034238ba99f/header.jpg?t=1796829096",
@@ -130,7 +130,7 @@
     {
       "appid": 387990,
       "name": "Scrap Mechanic",
-      "price": "28,99€",
+      "price": "14,49€",
       "priority": 15,
       "date_added": 1791490567,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/387990/5c31bde0a901d9459a8d8c556c5a44262b5f57e4/header.jpg?t=1784914037",
@@ -139,7 +139,7 @@
     {
       "appid": 1259420,
       "name": "Days Gone",
-      "price": "39,99€",
+      "price": "13,19€",
       "priority": 16,
       "date_added": 1791661838,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/header.jpg?t=1750947718",
@@ -148,7 +148,7 @@
     {
       "appid": 1868140,
       "name": "DAVE THE DIVER",
-      "price": "19,99€",
+      "price": "9,99€",
       "priority": 17,
       "date_added": 1791662340,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/81bdb3bce15d27ca1b4554a642d91096e89be229/header.jpg?t=1791478061",
@@ -157,7 +157,7 @@
     {
       "appid": 489830,
       "name": "The Elder Scrolls V: Skyrim Special Edition",
-      "price": "39,99€",
+      "price": "7,99€",
       "priority": 18,
       "date_added": 1791663121,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489830/header.jpg?t=1786648247",
@@ -166,7 +166,7 @@
     {
       "appid": 1086940,
       "name": "Baldur's Gate 3",
-      "price": "59,99€",
+      "price": "38,99€",
       "priority": 19,
       "date_added": 1791663355,
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
